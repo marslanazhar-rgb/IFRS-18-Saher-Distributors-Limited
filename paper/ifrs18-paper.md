@@ -2,7 +2,7 @@
 
 **To:** Chief Financial Officer, Saher Distributors Limited
 **Date:** December 2026
-**Status:** Draft 3, for discussion
+**Status:** Draft 4, for discussion
 
 *Saher figures are for the year ended 30 June 2026, in Rs million, from the company's own data. Every statement about IFRS 18, IAS 7, SECP or ICAP is cited to a paragraph or page of a source in the reference list. Anything I could not check against a source I opened is in the "Could not verify" list at the end.*
 
@@ -86,10 +86,11 @@ Every item of income and expense goes into one of five categories: operating, in
 | Income taxes | Only taxes within IAS 12 | Tax 450 | para. 67 |
 | Operating | Everything else | All other lines | para. 52 |
 
-Three operating items need a word of explanation:
+Two operating items need a word of explanation:
 - **Gain on vehicles, 30.** The standard classifies gains and losses "on the disposal of property, plant and equipment—in the operating category" (IFRS 18, para. B60(a)).
-- **Exchange loss, 25.** Exchange differences go in the same category as the income and expenses from the item that gave rise to them (IFRS 18, para. B65). A payable for goods is not a liability that only raises finance (IFRS 18, para. B53(a)). Where a liability arises from a transaction that does not only raise finance, such as a supplier giving extended credit at interest, classifying the exchange difference can take judgement (IFRS 18, para. B67). Saher's figures do not say whether the foreign supplier payable bears interest. If it does not, as on normal trade terms, its only expense is the exchange loss, and that loss is operating. If it does, the finance team must decide whether part of the loss relates to the interest, and so to financing, and record the reasoning. An entity that cannot split exchange differences without undue cost or effort classifies them as operating (IFRS 18, para. B68). The paper assumes normal trade terms, and so an operating loss, until the finance team confirms the payable's terms.
 - **WPPF and WWF, 70 (judgement, as you agreed).** These are not IAS 12 income taxes (IFRS 18, para. 67) and are not investing or financing items. So they fall to the residual operating category (IFRS 18, para. 52). The standard does not mention these Pakistani levies.
+
+**Exchange loss on the supplier payable, 25.** An exchange difference goes in "the same category as the income and expenses from the items that gave rise to" it (IFRS 18, para. B65). A payable for goods is not a liability that only raises finance (IFRS 18, para. B53(a)), and the cost of the goods bought is operating (IFRS 18, para. B55(a)). So on normal trade terms the loss is operating. If the supplier charges interest for extended credit, the payable also gives rise to financing interest, and Saher must use judgement to decide whether the whole exchange difference relates to the operating or the financing amount. The standard says an entity "shall not allocate between categories" such a difference, and similar liabilities must be treated alike (IFRS 18, para. B67). If that assessment would involve undue cost or effort, the difference goes to operating (IFRS 18, para. B68). The paper assumes normal trade terms until the finance team confirms them.
 
 ### 3.2 Required subtotals
 
