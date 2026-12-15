@@ -2,7 +2,7 @@
 
 **To:** Chief Financial Officer, Saher Distributors Limited
 **Date:** December 2026
-**Status:** Draft 4, for discussion
+**Status:** Draft 5, for discussion
 
 *Saher figures are for the year ended 30 June 2026, in Rs million, from the company's own data. Every statement about IFRS 18, IAS 7, SECP or ICAP is cited to a paragraph or page of a source in the reference list. Anything I could not check against a source I opened is in the "Could not verify" list at the end.*
 
@@ -88,7 +88,7 @@ Every item of income and expense goes into one of five categories: operating, in
 
 Two operating items need a word of explanation:
 - **Gain on vehicles, 30.** The standard classifies gains and losses "on the disposal of property, plant and equipment—in the operating category" (IFRS 18, para. B60(a)).
-- **WPPF and WWF, 70 (judgement, as you agreed).** These are not IAS 12 income taxes (IFRS 18, para. 67) and are not investing or financing items. So they fall to the residual operating category (IFRS 18, para. 52). The standard does not mention these Pakistani levies.
+- **WPPF and WWF, 70 (judgement, as you agreed).** These are not IAS 12 income taxes (IFRS 18, para. 67) and are not investing or financing items. So they fall to the residual operating category (IFRS 18, para. 52). The standard does not mention these Pakistani levies, and I found no ICAP guidance on them (see the "Could not verify" list).
 
 **Exchange loss on the supplier payable, 25.** An exchange difference goes in "the same category as the income and expenses from the items that gave rise to" it (IFRS 18, para. B65). A payable for goods is not a liability that only raises finance (IFRS 18, para. B53(a)), and the cost of the goods bought is operating (IFRS 18, para. B55(a)). So on normal trade terms the loss is operating. If the supplier charges interest for extended credit, the payable also gives rise to financing interest, and Saher must use judgement to decide whether the whole exchange difference relates to the operating or the financing amount. The standard says an entity "shall not allocate between categories" such a difference, and similar liabilities must be treated alike (IFRS 18, para. B67). If that assessment would involve undue cost or effort, the difference goes to operating (IFRS 18, para. B68). The paper assumes normal trade terms until the finance team confirms them.
 
@@ -102,9 +102,9 @@ Saher may keep gross profit as an additional subtotal. Additional subtotals must
 
 Saher may keep presenting expenses by function if that gives the most useful structured summary (IFRS 18, para. 78). It must keep a separate cost of sales line and describe what each function line contains (IFRS 18, para. 82(a)–(b)).
 
-A single note must then give totals for depreciation, amortisation, employee benefits, impairment losses and inventory write-downs (IFRS 18, para. 83(a)). For each total, it must show the amount in each operating line item (IFRS 18, para. 83(b)(i)).
+A single note must then give totals for depreciation, amortisation, employee benefits, impairment losses and inventory write-downs (IFRS 18, para. 83(a)). For each total, it must show the amount in each operating line item (IFRS 18, para. 83(b)(i)) and list any line items outside the operating category that also include amounts relating to that total (IFRS 18, para. 83(b)(ii)). The amounts need not be the period's expense: if they include amounts capitalised in an asset, the note must say so and identify the assets (IFRS 18, para. B84(b)). The IFRS Interpretations Committee has confirmed that para. 83 has no exceptions and applies whenever any function line is presented in the operating category (IFRIC, Agenda Decision, April 2026, p. 1).
 
-**For Saher:** the totals exist today (280, 20, 1,150 and 45; no IAS 36 impairments). The split across cost of sales, distribution and administration does not, and must be captured from FY2027.
+**For Saher:** the totals exist today (280, 20, 1,150 and 45; no IAS 36 impairments). The split across cost of sales, distribution and administration does not, and must be captured from FY2027. On Saher's figures no line outside the operating category contains any of these totals, so the para. 83(b)(ii) list is expected to be empty; the finance team should confirm this when it tags FY2027.
 
 ### 3.4 Grouping and splitting
 
@@ -116,7 +116,7 @@ Items are grouped by shared characteristics and split by characteristics that ar
 
 An MPM is a subtotal of income and expenses that is used in public communications outside the financial statements and communicates management's view of an aspect of financial performance. It must also not be listed in para. 118 or required by IFRS (IFRS 18, para. 117).
 
-Public communications "include management commentary, press releases and investor presentations", but exclude oral communications, their transcripts and social media posts (IFRS 18, para. B119). A subtotal used publicly is presumed to show management's view, unless reasonable and supportable information rebuts that (IFRS 18, paras. 119–120).
+Public communications "include management commentary, press releases and investor presentations", but exclude oral communications, their transcripts and social media posts (IFRS 18, para. B119). The Interpretations Committee has added that this list does not make every presentation given to investors a public communication. Presentations shared under confidentiality with a small number of identifiable shareholders or potential investors, and not made available more widely, were not public communications in the case it considered; the assessment is a judgement (IFRIC, Agenda Decision, December 2026, p. 1). A subtotal used publicly is presumed to show management's view, unless reasonable and supportable information rebuts that (IFRS 18, paras. 119–120).
 
 Para. 118(b) excludes "operating profit or loss before depreciation, amortisation and impairments within the scope of IAS 36" (IFRS 18, para. 118(b)).
 
@@ -192,6 +192,8 @@ The fall of 180 (9.8%) is presentation only. The operating margin moves from 10.
 | A. Keep today's definition | 1,665 + D&A 300 + investment income 180 | 2,145 | Yes: needs the para. 123 note, reconciled to 1,965 (+180) |
 | B. Align to IFRS 18 | 1,665 + D&A 300 | 1,965 | No: excluded by para. 118(b), as long as there are no IAS 36 impairments |
 
+Option B is outside the MPM rules only while it is exactly the para. 118(b) subtotal: operating profit before depreciation, amortisation and IAS 36 impairments. If Saher books an IAS 36 impairment in a later year and does not add it back, the measure is no longer that subtotal and must be tested as an MPM (IFRS 18, paras. 117, 118(b)). The definition should therefore add back any IAS 36 impairment from the start.
+
 Option A keeps the headline but adds an audited reconciliation every quarter. Option B lowers the number by 180, needs no MPM note, and lines up with the new operating profit.
 
 **Covenant.** The minimum is 4 × 410 = 1,640. We do not know whether the loan agreement fixes the EBITDA definition at signing or follows current standards.
@@ -216,9 +218,9 @@ Both pass, but the second case loses about a third of the buffer.
 | Less: gain net of tax | (21.1) |
 | **Adjusted profit after tax** | **1,038.9 (≈ 1,039)** |
 
-The method has to be described in the MPM note (IFRS 18, para. 123(e)). The tax team should confirm that the gain is not taxed at a different rate.
+This is a reasonable pro rata allocation because 450 is Saher's whole tax charge, current and deferred, spread across all profit in proportion. It assumes the gain is taxed like other profit; if it is not, statutory rates or a specific calculation would fit better (IFRS 18, para. B141(a), (c)). Each percentage point on the gain of 30 moves the tax effect by only 0.3. The method must be described in the MPM note (IFRS 18, para. 123(e)).
 
-**Investor briefings.** From Q1 FY2028, every subtotal in Saher's written investor material is tested against the MPM rules: slides, press releases and management commentary all count (IFRS 18, para. B119). In my view, the directors' report published with the accounts is management commentary for this purpose. What an executive says on an analyst call, and its transcript, do not count (IFRS 18, para. B119). This is not a way round the rules. If EBITDA is on a slide shown on the call, it is in an investor presentation and is an MPM. The practical step is a review of every investor deck, press release and report template before Q1 FY2028, listing each subtotal Saher uses and whether it is a para. 118 subtotal, an IFRS total or an MPM.
+**Investor briefings.** From Q1 FY2028, every subtotal in Saher's written investor material must be tested against the MPM rules. Published slides, press releases and management commentary are public communications; analyst-call remarks and their transcripts are not (IFRS 18, para. B119). A slide shown on the call is still an investor presentation. In my view, the directors' report is management commentary, while the covenant compliance pack sent only to the lender under the loan agreement is not a public communication, by analogy with the Committee's case (IFRIC, Agenda Decision, December 2026, p. 1). The practical step is to review every investor deck, press release and report template before Q1 FY2028 and label each subtotal as a para. 118 subtotal, an IFRS total or an MPM.
 
 Investors will see a lower operating profit, possibly a lower EBITDA, and a higher operating cash flow (section 4.4). They should be shown restated FY2027 figures before the first IFRS 18 quarter, so that the 180 fall is understood as a change of presentation, not of trading.
 
@@ -272,6 +274,8 @@ None of these risks is technically difficult. Each depends on a decision being t
 | 3 | Reports of the Boards 2025, Report of the Accounting Standards Board, pp. 162–163 | Institute of Chartered Accountants of Pakistan | 2025 | https://icap.org.pk/view/?add=per/icap/annualreports/&file=Reports-of-the-Boards-2025.pdf |
 | 4 | IAS 7 *Statement of Cash Flows*, as amended by IFRS 18 (paras. 14, 18, 31, 33A, 34A–34B, 64), online Standard read on ifrs.org | International Accounting Standards Board, IFRS Foundation | Amendments issued April 2024 | https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/ |
 | 5 | Applying IFRS: A closer look at IFRS 18 (Updated April 2026), secondary source | EY | April 2026 | https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf |
+| 6 | Agenda Decision: Scope of the Requirement to Disclose Expenses by Nature (IFRS 18) | IFRS Interpretations Committee, IFRS Foundation | April 2026 | https://www.ifrs.org/content/dam/ifrs/supporting-implementation/agenda-decisions/2026/scope-of-the-requirement-to-disclose-expenses-by-nature-apr-26.pdf |
+| 7 | Agenda Decision: Management-defined Performance Measures—Public Communications (IFRS 18) | IFRS Interpretations Committee, IFRS Foundation | December 2026 | https://www.ifrs.org/content/dam/ifrs/supporting-implementation/agenda-decisions/2026/mpms-public-communications-ifrs-18.pdf |
 
 ---
 
@@ -285,10 +289,13 @@ None of these risks is technically difficult. Each depends on a decision being t
 | 4 | Whether the S.R.O. permits early adoption | The S.R.O. is silent. This does not affect the advice, since early adoption is not recommended. |
 | 5 | Whether the deposits and T-bills are cash equivalents (para. 53(b)) or other investments (para. 53(c)) | Maturities are not in the company figures. Both are investing. |
 | 6 | Whether the foreign supplier payable bears interest | Not in the company figures. The paper assumes normal trade terms. If it bears interest, para. B67 needs a judgement on the exchange loss. |
-| 7 | No IAS 36 impairments in FY2026 | None shown in the company figures. Option B depends on this (para. 118(b)). |
+| 7 | No IAS 36 impairments in FY2026 | None shown in the company figures. Option B stays outside the MPM rules only if its definition adds back any future IAS 36 impairment (para. 118(b)). |
 | 8 | Split of D&A, employee benefits and write-downs by function line (para. 83(b)(i)) | Not in the company figures. |
 | 9 | Actual tax on the vehicle gain | 29.8% is an approximation from Saher's own figures. |
 | 10 | The covenant's EBITDA definition, and how often the covenant is tested | Loan agreement not available. Both cases are shown. |
 | 11 | Saher's total operating cash flow | Not in the company figures. Only the change (+220) is shown. |
 | 12 | The Gazette of Pakistan version of the S.R.O. | I read the S.R.O. on SECP's website only. |
 | 13 | Whether a third balance sheet is needed (para. 37) | A materiality judgement for the auditors. |
+| 14 | ICAP guidance on classifying WPPF and WWF under IFRS 18 | I searched icap.org.pk for "WPPF", "Workers Welfare Fund" and "Workers Profit Participation" in December 2026 and found nothing. The operating classification rests on paras. 52 and 67 and is labelled as judgement. |
+| 15 | Whether any line outside the operating category contains a para. 83 total (para. 83(b)(ii)) | The company figures show none, but they do not give enough detail to be sure. |
+| 16 | Whether the lender's compliance pack is shared under confidentiality | The loan agreement is not available. The paper's view that the pack is not a public communication depends on it. |
