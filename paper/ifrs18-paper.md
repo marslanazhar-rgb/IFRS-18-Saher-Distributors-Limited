@@ -2,7 +2,7 @@
 
 **To:** Chief Financial Officer, Saher Distributors Limited
 **Date:** December 2026
-**Status:** Draft 2, for discussion
+**Status:** Draft 3, for discussion
 
 *Saher figures are for the year ended 30 June 2026, in Rs million, from the company's own data. Every statement about IFRS 18, IAS 7, SECP or ICAP is cited to a paragraph or page of a source in the reference list. Anything I could not check against a source I opened is in the "Could not verify" list at the end.*
 
@@ -79,16 +79,16 @@ IFRS 18 permits early application (IFRS 18, para. C1), and the S.R.O. does not m
 
 Every item of income and expense goes into one of five categories: operating, investing, financing, income taxes or discontinued operations (IFRS 18, para. 47). An entity must first assess whether it has a specified main business activity: investing in assets, or providing financing to customers (IFRS 18, para. 49). The standard's examples include investment entities, insurers and banks (IFRS 18, paras. B31–B32). Saher is a distributor and has neither, so the general rules below apply.
 
-| Category | Rule | Saher items |
-|---|---|---|
-| Investing | Income from associates (IFRS 18, para. 53(a)); from cash and cash equivalents (para. 53(b)); and from assets that generate a return individually and largely independently (para. 53(c)), such as debt or equity investments (para. B46(a)), including interest and dividends (para. B47(a)–(b)) | Associate 75; bank deposits and T-bills 140; dividends 40 |
-| Financing | Interest on liabilities that only raise finance, such as loans (IFRS 18, paras. 59(a), 60(a), B51(a), B52(a)). Interest on other liabilities, such as lease liabilities (paras. 59(b), 61(a), B53(c), B54(c)) | Loan and running finance interest 350; lease interest 60 |
-| Income taxes | Only tax within IAS 12 (IFRS 18, para. 67) | Tax 450 |
-| Operating | Everything else (IFRS 18, para. 52) | All other lines |
+| Category | What goes in it | Saher items (Rs m) | Source (IFRS 18) |
+|---|---|---|---|
+| Investing | Income from associates, from cash and cash equivalents, and from investments that earn a return on their own, such as interest and dividends | Associate 75; bank deposits and T-bills 140; dividends 40 | paras. 53(a)–(c), B46(a), B47(a)–(b) |
+| Financing | Interest on borrowings, and interest on other liabilities such as leases | Loan and running finance interest 350; lease interest 60 | paras. 59(a)–(b), 60(a), 61(a), B51(a), B52(a), B53(c), B54(c) |
+| Income taxes | Only taxes within IAS 12 | Tax 450 | para. 67 |
+| Operating | Everything else | All other lines | para. 52 |
 
 Three operating items need a word of explanation:
 - **Gain on vehicles, 30.** The standard classifies gains and losses "on the disposal of property, plant and equipment—in the operating category" (IFRS 18, para. B60(a)).
-- **Exchange loss, 25.** Exchange differences go in the same category as the item that gave rise to them (IFRS 18, para. B65). A supplier payable is not a liability that only raises finance (IFRS 18, para. B53(a)). If the payable carries no interest, the loss is operating.
+- **Exchange loss, 25.** Exchange differences go in the same category as the income and expenses from the item that gave rise to them (IFRS 18, para. B65). A payable for goods is not a liability that only raises finance (IFRS 18, para. B53(a)). Where a liability arises from a transaction that does not only raise finance, such as a supplier giving extended credit at interest, classifying the exchange difference can take judgement (IFRS 18, para. B67). Saher's figures do not say whether the foreign supplier payable bears interest. If it does not, as on normal trade terms, its only expense is the exchange loss, and that loss is operating. If it does, the finance team must decide whether part of the loss relates to the interest, and so to financing, and record the reasoning. An entity that cannot split exchange differences without undue cost or effort classifies them as operating (IFRS 18, para. B68). The paper assumes normal trade terms, and so an operating loss, until the finance team confirms the payable's terms.
 - **WPPF and WWF, 70 (judgement, as you agreed).** These are not IAS 12 income taxes (IFRS 18, para. 67) and are not investing or financing items. So they fall to the residual operating category (IFRS 18, para. 52). The standard does not mention these Pakistani levies.
 
 ### 3.2 Required subtotals
@@ -115,7 +115,7 @@ Items are grouped by shared characteristics and split by characteristics that ar
 
 An MPM is a subtotal of income and expenses that is used in public communications outside the financial statements and communicates management's view of an aspect of financial performance. It must also not be listed in para. 118 or required by IFRS (IFRS 18, para. 117).
 
-Public communications include press releases and investor presentations, but exclude oral communications and their transcripts (IFRS 18, para. B119). A subtotal used publicly is presumed to show management's view, unless reasonable and supportable information rebuts that (IFRS 18, paras. 119–120).
+Public communications "include management commentary, press releases and investor presentations", but exclude oral communications, their transcripts and social media posts (IFRS 18, para. B119). A subtotal used publicly is presumed to show management's view, unless reasonable and supportable information rebuts that (IFRS 18, paras. 119–120).
 
 Para. 118(b) excludes "operating profit or loss before depreciation, amortisation and impairments within the scope of IAS 36" (IFRS 18, para. 118(b)).
 
@@ -132,12 +132,15 @@ Changing or dropping an MPM requires an explanation and restated comparatives (I
 
 ### 3.6 IAS 7 amendments
 
-The IAS 7 amendments take effect with IFRS 18 (IFRS 18, Appendix D). Their text is not in the IFRS 18 issue, which says they have been incorporated into the other standards (IFRS 18, Appendix D, p. A1074). The points below therefore come from a secondary source:
-- the indirect method starts from operating profit (EY, Applying IFRS 18, p. 137);
-- for an entity without a specified main business activity, interest paid is financing, and interest and dividends received are investing (EY, Applying IFRS 18, p. 137);
-- dividends paid are financing (EY, Applying IFRS 18, p. 137).
+IFRS 18 amended IAS 7, adding paras. 33A and 34A–34D and deleting paras. 33 and 34, and an entity "shall apply those amendments when it applies IFRS 18" (IAS 7, para. 64). For Saher that means from the year ending 30 June 2028, with FY2027 restated. The amended text is now part of IAS 7 itself (IFRS 18, Appendix D, p. A1074). The main changes for Saher are:
+- The indirect method starts from "operating profit or loss" (IAS 7, para. 18(b)), not profit before tax.
+- Interest and dividends received and paid must each be presented separately and classified consistently (IAS 7, para. 31).
+- An entity without a specified main business activity classifies interest paid as financing, and interest and dividends received as investing (IAS 7, para. 34A(a)–(b)). The accounting policy choices that IAS 7 allowed before are gone. Paras. 34B–34D apply only to entities whose main business is investing or financing (IAS 7, para. 34B), so not to Saher.
+- "An entity shall classify dividends paid as cash flows from financing activities" (IAS 7, para. 33A).
 
-Section 4.4 shows the effect on Saher.
+EY's guide gives the same reading (EY, Applying IFRS 18, p. 137). It is cited here only as a secondary source.
+
+**For Saher:** the vehicle gain of 30 stays in operating profit, but the sale proceeds are investing cash flows (IAS 7, para. 14). So the indirect method must still deduct the gain (IAS 7, para. 18(b)(iii)). Section 4.4 shows the overall effect.
 
 ---
 
@@ -214,17 +217,19 @@ Both pass, but the second case loses about a third of the buffer.
 
 The method has to be described in the MPM note (IFRS 18, para. 123(e)). The tax team should confirm that the gain is not taxed at a different rate.
 
-**Investor briefings.** From Q1 FY2028, every subtotal in Saher's investor presentations and press releases is tested against the MPM rules (IFRS 18, para. B119). Investors will see a lower operating profit, possibly a lower EBITDA, and a higher operating cash flow (section 4.4). They should be shown restated FY2027 figures before the first IFRS 18 quarter.
+**Investor briefings.** From Q1 FY2028, every subtotal in Saher's written investor material is tested against the MPM rules: slides, press releases and management commentary all count (IFRS 18, para. B119). In my view, the directors' report published with the accounts is management commentary for this purpose. What an executive says on an analyst call, and its transcript, do not count (IFRS 18, para. B119). This is not a way round the rules. If EBITDA is on a slide shown on the call, it is in an investor presentation and is an MPM. The practical step is a review of every investor deck, press release and report template before Q1 FY2028, listing each subtotal Saher uses and whether it is a para. 118 subtotal, an IFRS total or an MPM.
+
+Investors will see a lower operating profit, possibly a lower EBITDA, and a higher operating cash flow (section 4.4). They should be shown restated FY2027 figures before the first IFRS 18 quarter, so that the 180 fall is understood as a change of presentation, not of trading.
 
 ### 4.4 Cash flow statement
 
 | Item | Today | Under amended IAS 7 | Effect on operating cash flow |
 |---|---|---|---|
-| Starting point of indirect method | Profit before tax 1,510 | Operating profit 1,665 | None. The removed items stay out: 1,510 + finance costs 410 − investment income 180 − associate 75 = 1,665 |
-| Interest paid 395 | Operating | Financing | +395 |
-| Interest received 135 | Operating | Investing | −135 |
-| Dividends received 40 | Operating | Investing | −40 |
-| Dividends paid 300 | Financing | Financing | None |
+| Starting point of indirect method (IAS 7, para. 18(b)) | Profit before tax 1,510 | Operating profit 1,665 | None. The removed items stay out: 1,510 + finance costs 410 − investment income 180 − associate 75 = 1,665 |
+| Interest paid 395 (IAS 7, para. 34A(a)) | Operating | Financing | +395 |
+| Interest received 135 (IAS 7, para. 34A(b)) | Operating | Investing | −135 |
+| Dividends received 40 (IAS 7, para. 34A(b)) | Operating | Investing | −40 |
+| Dividends paid 300 (IAS 7, para. 33A) | Financing | Financing | None |
 | **Net change** | | | **+220** |
 
 Operating cash flow rises by 220, investing by 175 and financing falls by 395. Net cash flow does not change. The brief does not give Saher's total operating cash flow, so I have shown the change rather than a restated total.
@@ -264,7 +269,8 @@ None of these risks is technically difficult. Each depends on a decision being t
 | 1 | IFRS 18 *Presentation and Disclosure in Financial Statements* (paras. 1–132, Appendices A–D; bound-volume extract pp. A999–A1075) | International Accounting Standards Board, IFRS Foundation | Issued April 2024 | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/ |
 | 2 | S.R.O. 2444(I)/2025, Notification: Adoption of IFRS 18 and IFRS 19 | Securities and Exchange Commission of Pakistan | 12 December 2025 (posted 18 December 2025) | https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/ |
 | 3 | Reports of the Boards 2025, Report of the Accounting Standards Board, pp. 162–163 | Institute of Chartered Accountants of Pakistan | 2025 | https://icap.org.pk/view/?add=per/icap/annualreports/&file=Reports-of-the-Boards-2025.pdf |
-| 4 | Applying IFRS: A closer look at IFRS 18 (Updated April 2026), secondary source | EY | April 2026 | https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf |
+| 4 | IAS 7 *Statement of Cash Flows*, as amended by IFRS 18 (paras. 14, 18, 31, 33A, 34A–34B, 64), online Standard read on ifrs.org | International Accounting Standards Board, IFRS Foundation | Amendments issued April 2024 | https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/ |
+| 5 | Applying IFRS: A closer look at IFRS 18 (Updated April 2026), secondary source | EY | April 2026 | https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf |
 
 ---
 
@@ -274,10 +280,10 @@ None of these risks is technically difficult. Each depends on a decision being t
 |---|---|---|
 | 1 | The IASB's reasons for issuing IFRS 18 | They are in the Basis for Conclusions, which a free IFRS account does not include. The paper states only the objective in para. 1. |
 | 2 | The IASB's reasoning on EBITDA-type measures and on loan covenants | Basis for Conclusions not available. The paper relies only on para. 118(b). |
-| 3 | The amended IAS 7 paragraphs | They are not in the IFRS 18 issue (Appendix D, p. A1074). Cited from EY only, as a secondary source. |
+| 3 | Page numbers for IAS 7 | I read IAS 7 in the online Standard on ifrs.org, which has paragraph numbers but no page numbers. It is cited by paragraph. |
 | 4 | Whether the S.R.O. permits early adoption | The S.R.O. is silent. This does not affect the advice, since early adoption is not recommended. |
 | 5 | Whether the deposits and T-bills are cash equivalents (para. 53(b)) or other investments (para. 53(c)) | Maturities are not in the company figures. Both are investing. |
-| 6 | Whether the foreign supplier payable bears interest | Not in the company figures. If it does, para. B67 needs a judgement on the exchange loss. |
+| 6 | Whether the foreign supplier payable bears interest | Not in the company figures. The paper assumes normal trade terms. If it bears interest, para. B67 needs a judgement on the exchange loss. |
 | 7 | No IAS 36 impairments in FY2026 | None shown in the company figures. Option B depends on this (para. 118(b)). |
 | 8 | Split of D&A, employee benefits and write-downs by function line (para. 83(b)(i)) | Not in the company figures. |
 | 9 | Actual tax on the vehicle gain | 29.8% is an approximation from Saher's own figures. |
