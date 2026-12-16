@@ -2,7 +2,7 @@
 
 **For:** Financial controller, reporting accountants and quarterly report preparer
 **Date:** December 2026
-**Status:** Draft 2, for discussion
+**Status:** Final
 **Companion to:** *IFRS 18 and Saher Distributors Limited: what changes and what the CFO must decide* (the paper, final version)
 
 *Saher figures are in Rs million and come from the company's own data. Every statement about IFRS 18, IAS 7, IAS 34, SECP or ICAP is cited to a paragraph or page of a source in the reference list. Anything I could not check against a source I opened is in the "Could not verify" list at the end.*
@@ -49,7 +49,7 @@ Board and audit committee dates are not in the company facts. They are shown as 
 | T1 | Obtain board and audit committee dates for every report below and enter them in this table | CS, FC | 31 December 2026 | – |
 | T2 | Add an IFRS 18 category code to every profit or loss account in the ledger, using the mapping table | FC | 31 December 2026 | Section 3 |
 | T3 | Tag Q1 FY2027 (to 30 September 2026) and Q2 FY2027 (to 31 December 2026) transactions by category | RA | 15 January 2027 | Sections 3, 4 |
-| T4 | Capture depreciation, amortisation, employee benefits and inventory write-downs by function line, from 1 July 2026 | FC | 15 January 2027 | Section 5.2 |
+| T4 | Capture depreciation, amortisation, employee benefits, IAS 36 impairment losses and reversals, and inventory write-downs and reversals by function line, and by any line outside operating, from 1 July 2026 | FC | 15 January 2027 | Section 5.2 |
 | T5 | Restate Q1 and Q2 FY2027 (three months and six months) under IFRS 18 | RA | 15 January 2027 | Sections 4, 7 |
 | T6 | CFO decisions: covenant EBITDA definition confirmed with the lender; EBITDA Option A or B; approval of classifications, including the three judgements, agreed with the auditors; whether to keep Adjusted profit after tax | CFO | 31 March 2027 | Sections 3, 5.1 |
 | T7 | Confirm the tax effect method for the MPM note | TM | 31 March 2027 | Section 5.1 |
@@ -97,9 +97,11 @@ Use this table to set the category code on each ledger account (task T2). Every 
 
 **The three judgements**, approved under T6:
 
-1. **Bank deposits and T-bills, 140.** Deposits and T-bills that are cash equivalents fall under para. 53(b); the rest fall under para. 53(c), because they earn a return individually (IFRS 18, para. 53). Both routes lead to investing, so only the note wording depends on maturities. *Action (RA):* list each deposit and T-bill with its maturity at acquisition.
+1. **Bank deposits and T-bills, 140.** Deposits and T-bills that are cash equivalents fall under para. 53(b); the rest fall under para. 53(c), because they earn a return individually (IFRS 18, para. 53). Both routes lead to investing, so only the note wording depends on the answer. A cash equivalent is a short-term, highly liquid investment that is readily convertible to a known amount of cash and is subject to an insignificant risk of changes in value (IAS 7, para. 6). It is held to meet short-term cash commitments, and normally has a maturity of three months or less from acquisition (IAS 7, para. 7). *Action (RA):* for each deposit and T-bill, record the purpose, the maturity at acquisition, whether it can be withdrawn or sold early, and any penalty or price risk. File the bank confirmations and T-bill statements with the assessment.
 2. **WPPF and WWF, 70.** These are not income taxes within IAS 12 (IFRS 18, para. 67) and they are not investing or financing items, so they fall to the residual operating category (IFRS 18, para. 52). The standard does not mention these levies (judgement).
-3. **Exchange loss, 25.** An exchange difference goes in the same category as the income and expenses from the item that gave rise to it (IFRS 18, para. B65). A payable for goods is not a liability that only raises finance (IFRS 18, para. B53(a)), and the cost of the goods is operating (IFRS 18, para. B55(a)), so on normal trade terms the loss is operating. If the supplier charges interest for extended credit, Saher must decide whether the whole difference relates to the operating or the financing amount. It must not split it between categories, and similar liabilities must be treated alike (IFRS 18, para. B67). If that assessment involves undue cost or effort, the difference goes to operating (IFRS 18, para. B68). *Action (RA):* confirm the supplier's terms and record the result on the account.
+3. **Exchange loss, 25.** An exchange difference goes in the same category as the income and expenses from the item that gave rise to it (IFRS 18, para. B65). A payable for goods is not a liability that only raises finance (IFRS 18, para. B53(a)), and the cost of the goods is operating (IFRS 18, para. B55(a)), so on normal trade terms the loss is operating. If the supplier charges interest for extended credit, Saher must decide whether the whole difference relates to the operating or the financing amount. It must not split it between categories, and similar liabilities must be treated alike (IFRS 18, para. B67). If that assessment involves undue cost or effort, the difference goes to operating (IFRS 18, para. B68). *Action (RA):* confirm the supplier's terms, file the supplier agreement or the invoice terms with the assessment, and record the result on the account.
+
+**Evidence for every judgement.** For each of the three judgements, keep one file with the facts, the documents behind them, the paragraphs applied, the conclusion and the T6 approval. The auditors will ask for it, and the FY2027 restatement depends on it.
 
 **Operating is the residual category.** Anything not classified elsewhere is operating (IFRS 18, para. 52). If a new account appears, first check whether it belongs in investing (IFRS 18, para. 53), financing (IFRS 18, para. 59) or income taxes (IFRS 18, para. 67). If it belongs in none of them, code it operating.
 
@@ -192,12 +194,12 @@ For Saher, the T12 review has to answer three questions:
 | EBITDA, Option A (2,145) | Yes | Yes: it is not a para. 118 subtotal |
 | EBITDA, Option B (1,965) | Yes | No: it is operating profit before depreciation, amortisation and IAS 36 impairments (IFRS 18, para. 118(b)) |
 
-Under Option B, define EBITDA so that it adds back any IAS 36 impairment. Otherwise, in a year with an impairment, it would stop being the para. 118(b) subtotal and would have to be tested as an MPM (IFRS 18, paras. 117, 118(b)).
+Under Option B, define EBITDA so that it adds back any IAS 36 impairment. Otherwise, in a year with an impairment, it would stop being the para. 118(b) subtotal and would have to be tested as an MPM (IFRS 18, paras. 117, 118(b)). Para. 118(b) says "impairments within the scope of IAS 36" and does not mention reversals. In the manual's view (judgement), the definition should also exclude IAS 36 impairment reversals, so that the measure is consistently "before impairments" in every year. Agree this wording with the auditors under T6.
 
 The covenant compliance pack sent only to the lender is, in the paper's view, not a public communication, by analogy with the Committee's case (IFRIC, Agenda Decision, December 2026, p. 1). Confirm that the loan agreement makes the pack confidential.
 
-**Step 5.1.2: Write the note.** (RA) Put all MPM disclosures in one note (IFRS 18, para. 122). For each MPM, give:
-- why management thinks it is useful (IFRS 18, para. 123(a));
+**Step 5.1.2: Write the note.** (RA) Put all MPM disclosures in one note (IFRS 18, para. 122). Open the note with a statement that the MPMs give management's view of an aspect of Saher's financial performance as a whole and are not necessarily comparable with similarly labelled measures of other entities (IFRS 18, para. 122). Label and describe each MPM clearly, in a way that does not mislead (IFRS 18, para. 123). For each MPM, give:
+- a description of the aspect of performance it communicates, including why management thinks it is useful (IFRS 18, para. 123(a));
 - how it is calculated (IFRS 18, para. 123(b));
 - a reconciliation to the most directly comparable para. 118 subtotal or IFRS total or subtotal (IFRS 18, para. 123(c));
 - the tax and non-controlling interest effect of each reconciling item (IFRS 18, para. 123(d));
@@ -228,11 +230,16 @@ The covenant compliance pack sent only to the lender is, in the paper's view, no
 
 The tax figures in this table are not in the paper. They apply the paper's 29.8% approximation to the two reconciling items, because para. 123(d) requires a tax effect for each item. The tax effects are disclosed. They do not change the measure. Dividend income may be taxed at a different rate from other profit, so the TM must confirm the 29.8% approximation for these items under T7.
 
-**Step 5.1.5: Keep the measures stable.** (FC) If Saher changes or stops an MPM, it must explain why and restate the comparatives (IFRS 18, para. 124). The MPM note is also required in each quarterly report (IAS 34, para. 16A(m)).
+**Step 5.1.5: Keep the measures stable.** (FC) If Saher changes how it calculates an MPM, adds one, stops using one, or changes how it determines the tax effects, the note must give three things (IFRS 18, para. 124(a)–(c)):
+- an explanation that lets users understand the change and its effects;
+- the reasons for it;
+- restated comparatives, unless restating them is impracticable. Impracticability is judged by IAS 8 paras. 50–53.
+
+If the comparatives are not restated because it is impracticable, say so (IFRS 18, para. 125). The MPM note is also required in each quarterly report (IAS 34, para. 16A(m)).
 
 ### 5.2 Expenses by nature, for a company that presents by function
 
-**Step 5.2.1: Confirm the scope.** (FC) Saher presents expenses by function in the operating category, so it must give a single note with the totals for depreciation, amortisation, employee benefits, impairment losses and inventory write-downs (IFRS 18, para. 83(a)). Para. 83 has no exceptions: it applies whenever any line of expenses classified by function is presented in the operating category (IFRIC, Agenda Decision, April 2026, p. 1).
+**Step 5.2.1: Confirm the scope.** (FC) Saher presents expenses by function in the operating category, so it must give a single note with five totals: depreciation; amortisation; employee benefits; impairment losses and reversals of impairment losses; and write-downs and reversals of write-downs of inventories (IFRS 18, para. 83(a)). FY2026 had no IAS 36 impairments and no reversals, but FY2027 and FY2028 may. T4 captures them every quarter, so the note is never built from an assumption. Para. 83 has no exceptions: it applies whenever any line of expenses classified by function is presented in the operating category (IFRIC, Agenda Decision, April 2026, p. 1).
 
 **Step 5.2.2: Split each total by line.** (RA) For each total, show the amount in each operating line item (IFRS 18, para. 83(b)(i)). List any line item outside the operating category that also contains part of the total (IFRS 18, para. 83(b)(ii)). The company facts give the totals but only some of the split. The empty cells are filled from the T4 capture:
 
@@ -241,8 +248,8 @@ The tax figures in this table are not in the paper. They apply the paper's 29.8%
 | Depreciation, 280 | to be captured (T4) | includes depreciation of vehicles; amount to be captured (T4) | to be captured (T4) | none expected |
 | Amortisation, 20 | to be captured (T4) | to be captured (T4) | includes amortisation of software; amount to be captured (T4) | none expected |
 | Employee benefits, 1,150 | to be captured (T4) | includes sales staff; amount to be captured (T4) | includes head office staff; amount to be captured (T4) | none expected |
-| Impairment losses (IAS 36), nil | – | – | – | – |
-| Inventory write-downs, 45 | 45 | – | – | none expected |
+| Impairment losses and reversals (IAS 36), nil in FY2026 | capture under T4 | capture under T4 | capture under T4 | capture under T4 |
+| Inventory write-downs and reversals, 45 (write-downs) | 45 | – | – | none expected |
 
 **Step 5.2.3: Check for capitalised amounts.** (RA) The amounts in the note need not be the period's expense. If they include amounts first capitalised in an asset (for example, warehouse staff costs in inventory), the note must say so and name the assets (IFRS 18, para. B84(b)). Check the ledger and add the sentence if it applies.
 
@@ -334,13 +341,14 @@ Revenue, cost of sales, distribution costs, administrative expenses, income tax 
 **Set-up**
 - [ ] T1 Board and audit committee dates entered in the timetable
 - [ ] T2 Every profit or loss account carries an IFRS 18 category code
-- [ ] T4 Depreciation, amortisation, employee benefits and write-downs captured by function line from 1 July 2026
-- [ ] Deposits and T-bills listed with maturities (judgement 1)
-- [ ] Supplier payable terms confirmed (judgement 3)
+- [ ] T4 Depreciation, amortisation, employee benefits, IAS 36 impairment losses and reversals, and inventory write-downs and reversals captured by function line from 1 July 2026
+- [ ] Deposits and T-bills assessed against IAS 7 paras. 6–7, with bank evidence filed (judgement 1)
+- [ ] Supplier payable terms confirmed, with the agreement filed (judgement 3)
+- [ ] Evidence file complete for all three judgements
 
 **Decisions (by 31 March 2027)**
 - [ ] T6 Covenant EBITDA definition confirmed in writing with the lender
-- [ ] T6 EBITDA Option A or B chosen; if B, definition adds back IAS 36 impairments
+- [ ] T6 EBITDA Option A or B chosen; if B, definition excludes IAS 36 impairments and reversals (judgement agreed with auditors)
 - [ ] T6 Classifications and the three judgements approved and agreed with the auditors
 - [ ] T6 Decision on keeping Adjusted profit after tax
 - [ ] T7 Tax effect method confirmed, including for dividend income
@@ -353,7 +361,8 @@ Revenue, cost of sales, distribution costs, administrative expenses, income tax 
 - [ ] T11 Category totals sum to profit for the year
 - [ ] T11 Line-item reconciliation (para. C3) prepared
 - [ ] T11 Expenses-by-nature note complete, with no empty cells
-- [ ] T11 MPM note drafted, with tax and NCI columns
+- [ ] T11 MPM note drafted: para. 122 statement, clear labels, para. 123(a)–(e) for each MPM, tax and NCI columns
+- [ ] Any change, addition or cessation of an MPM explained under paras. 124–125
 - [ ] T9 / T11 Cash flow statement restated: starting point, interest and dividends moved
 
 **Communication**
@@ -395,7 +404,7 @@ Revenue, cost of sales, distribution costs, administrative expenses, income tax 
 |---|---|---|---|---|
 | 1 | IFRS 18 *Presentation and Disclosure in Financial Statements* (paras. 1–132, Appendices A–D), PDF extract and online Standard on ifrs.org | International Accounting Standards Board, IFRS Foundation | Issued April 2024 | https://www.ifrs.org/issued-standards/list-of-standards/ifrs-18-presentation-and-disclosure-in-financial-statements/ |
 | 2 | S.R.O. 2444(I)/2025, Notification: Adoption of IFRS 18 and IFRS 19 | Securities and Exchange Commission of Pakistan | 12 December 2025 (posted 18 December 2025) | https://www.secp.gov.pk/document/sro-2444-of-2025-adoption-of-ifrs-18-and-ifrs-19/ |
-| 3 | IAS 7 *Statement of Cash Flows*, as amended by IFRS 18 (paras. 14, 18, 31, 33A, 34A–34B, 64), online Standard | International Accounting Standards Board, IFRS Foundation | Amendments issued April 2024 | https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/ |
+| 3 | IAS 7 *Statement of Cash Flows*, as amended by IFRS 18 (paras. 6, 7, 14, 18, 31, 33A, 34A–34B, 64), online Standard | International Accounting Standards Board, IFRS Foundation | Amendments issued April 2024 | https://www.ifrs.org/issued-standards/list-of-standards/ias-7-statement-of-cash-flows/ |
 | 4 | IAS 34 *Interim Financial Reporting*, as amended by IFRS 18 (paras. 10, 16A(m), 61), online Standard | International Accounting Standards Board, IFRS Foundation | Amendments issued April 2024 | https://www.ifrs.org/issued-standards/list-of-standards/ias-34-interim-financial-reporting/ |
 | 5 | Agenda Decision: Scope of the Requirement to Disclose Expenses by Nature (IFRS 18) | IFRS Interpretations Committee, IFRS Foundation | April 2026 | https://www.ifrs.org/content/dam/ifrs/supporting-implementation/agenda-decisions/2026/scope-of-the-requirement-to-disclose-expenses-by-nature-apr-26.pdf |
 | 6 | Agenda Decision: Management-defined Performance Measures—Public Communications (IFRS 18) | IFRS Interpretations Committee, IFRS Foundation | December 2026 | https://www.ifrs.org/content/dam/ifrs/supporting-implementation/agenda-decisions/2026/mpms-public-communications-ifrs-18.pdf |
@@ -413,10 +422,11 @@ Revenue, cost of sales, distribution costs, administrative expenses, income tax 
 | 5 | Whether any employee benefits are capitalised in inventory (para. B84(b)) | Not in the company facts. To be checked in the ledger. |
 | 6 | Tax rate on the vehicle gain and on dividend and deposit income | 29.8% is the paper's approximation from Saher's own figures. Dividend income may be taxed differently. To be confirmed under T7. |
 | 7 | Non-controlling interests | The facts show no subsidiaries, so the effect is shown as nil. |
-| 8 | Whether the deposits and T-bills are cash equivalents (para. 53(b)) or other investments (para. 53(c)) | Maturities are not in the company facts. Both are investing. |
+| 8 | Whether the deposits and T-bills are cash equivalents (para. 53(b)) or other investments (para. 53(c)) | Maturity, liquidity and price risk of each deposit and T-bill are not in the company facts (IAS 7, paras. 6–7). Both routes are investing. |
 | 9 | Whether the foreign supplier payable bears interest | Not in the company facts. Normal trade terms are assumed (para. B67). |
 | 10 | The covenant's EBITDA definition, and whether the lender pack is confidential | Loan agreement not available. |
 | 11 | Saher's total operating cash flow | Not in the company facts. Only the change (+220) is shown. |
 | 12 | Page numbers for IAS 7, IAS 34 and paragraphs of IFRS 18 read online | Read in the online Standards on ifrs.org, which have paragraph numbers but no page numbers. Cited by paragraph. |
 | 13 | Basis for Conclusions on IFRS 18 | Not included in a free IFRS account. No point in this manual relies on it. |
-| 14 | ICAP guidance on WPPF and WWF | None found on icap.org.pk (searched December 2026). The classification is a labelled judgement. |
+| 14 | Whether para. 118(b) covers IAS 36 impairment reversals | The paragraph says only "impairments within the scope of IAS 36". Excluding reversals too is the manual's judgement; the Basis for Conclusions, which might explain it, is not available. |
+| 15 | ICAP guidance on WPPF and WWF | None found on icap.org.pk (searched December 2026). The classification is a labelled judgement. |
