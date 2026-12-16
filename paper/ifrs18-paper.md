@@ -24,7 +24,7 @@
 |---|---|---|
 | Operating profit | 1,845 | **1,665** (bank, T-bill and dividend income of 180 moves to investing) |
 | Profit before tax / profit for the year | 1,510 / 1,060 | Unchanged |
-| EBITDA, as defined today | 2,145 | Allowed, but becomes an audited MPM note. Or report 1,965 with no MPM note |
+| EBITDA, as defined today | 2,145 | Allowed, but needs an MPM note in every quarterly report and in the audited annual statements. Or report 1,965 with no MPM note |
 | Covenant cover (minimum 4×) | 5.23× | 5.23× or **4.79×**, depending on the loan wording |
 | Operating cash flow | – | **+220** higher, because interest paid moves to financing |
 
@@ -194,7 +194,7 @@ The fall of 180 (9.8%) is presentation only. The operating margin moves from 10.
 
 Option B is outside the MPM rules only while it is exactly the para. 118(b) subtotal: operating profit before depreciation, amortisation and IAS 36 impairments. If Saher books an IAS 36 impairment in a later year and does not add it back, the measure is no longer that subtotal and must be tested as an MPM (IFRS 18, paras. 117, 118(b)). The definition should therefore add back any IAS 36 impairment from the start.
 
-Option A keeps the headline but adds an audited reconciliation every quarter. Option B lowers the number by 180, needs no MPM note, and lines up with the new operating profit.
+Option A keeps the headline but adds an MPM reconciliation to every quarterly report and to the audited annual statements. Option B lowers the number by 180, needs no MPM note, and lines up with the new operating profit.
 
 **Covenant.** The minimum is 4 × 410 = 1,640. We do not know whether the loan agreement fixes the EBITDA definition at signing or follows current standards.
 
@@ -241,7 +241,7 @@ Operating cash flow rises by 220, investing by 175 and financing falls by 395. N
 
 ## 5. Recommendations
 
-**Why I recommend Option B for EBITDA.** Under Option A, Saher would have to reconcile, tax-effect and explain a measure that differs from the new operating profit only by investment income. That work would repeat in every quarterly report and every annual report, under audit. Option B tells investors the same story about trading performance and needs none of that note. It also takes the investment income out of EBITDA, which a lender may well prefer for a cover ratio. The cost is a headline figure 180 lower, which is best explained once, with restated FY2027 figures, before the first IFRS 18 quarter.
+**Why I recommend Option B for EBITDA.** Under Option A, Saher would have to reconcile, tax-effect and explain a measure that differs from the new operating profit only by investment income. That work would repeat in every quarterly report and in every annual report, where it is audited. Option B tells investors the same story about trading performance and needs none of that note. It also takes the investment income out of EBITDA, which a lender may well prefer for a cover ratio. The cost is a headline figure 180 lower, which is best explained once, with restated FY2027 figures, before the first IFRS 18 quarter.
 
 **Main risks if nothing is done.**
 - A covenant test on IFRS 18 figures, under a definition nobody has agreed, with headroom down to 325.
