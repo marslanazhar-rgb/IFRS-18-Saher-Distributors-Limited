@@ -2,7 +2,7 @@
 
 **To:** Chief Financial Officer, Saher Distributors Limited
 **Date:** December 2026
-**Status:** Draft 5, for discussion
+**Status:** Final
 
 *Saher figures are for the year ended 30 June 2026, in Rs million, from the company's own data. Every statement about IFRS 18, IAS 7, SECP or ICAP is cited to a paragraph or page of a source in the reference list. Anything I could not check against a source I opened is in the "Could not verify" list at the end.*
 
